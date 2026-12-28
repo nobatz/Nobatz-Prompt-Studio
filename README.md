@@ -1,6 +1,8 @@
-# H3-Prompt Studio
+# Nobatz Prompt Studio
 
 **Writes prompts for the MiniMax H3 video model, with an AI model running on your own PC.**
+
+I'm a beginner myself and made this to help other beginners. It is a free hobby project: no ads, nothing to buy, no data collected by me. Not affiliated with MiniMax.
 
 [Deutsche Fassung weiter unten](#deutsch)
 
@@ -10,7 +12,7 @@
 
 1. Download the zip file from the **Releases** section of this page.
 2. Unpack it (right-click, “Extract All”). A folder in “Documents” works well.
-3. Double-click `H3-Prompt-Studio.exe`. You can switch to English at the top.
+3. Double-click `Nobatz-Prompt-Studio.exe`. You can switch to English at the top.
 4. Click “Check my PC”. The app suggests a model that fits. Download it and start.
 
 No LM Studio, no Python, no account needed.
@@ -58,7 +60,16 @@ Run `bauen.cmd`. It uses the C# compiler that is part of Windows. `quelle\paket.
 
 The app is under the [MIT licence](LICENSE.txt). Third-party components and AI models have their own licences, see [LIZENZEN.txt](LIZENZEN.txt).
 
-MiniMax H3 is a product of MiniMax. This is an independent project with no connection to MiniMax.
+### Good to know
+
+- Independent hobby project: MiniMax did not make, review or endorse this app. The name is only used to say what the prompts are for.
+- MiniMax H3 is not included: The app only writes text. It does not download the video model and does not create videos.
+- Rules for H3 itself: The licence of the downloadable H3 weights (as of August 2026) does not cover the EU, the UK, South Korea and the USA. There you need separate permission from MiniMax. MiniMax says its online API is available worldwide. Please check the current terms: https://huggingface.co/MiniMaxAI/MiniMax-H3
+- Your content: Only use images, videos and sounds you are allowed to use. If you show real people, you usually need their consent. You are responsible for what you do with the prompts.
+- Prompts can contain mistakes. Read them before you use them.
+- No promises: I offer the app as it is, in my free time. I can't guarantee that it works on every PC, that I can help with every problem or that the prompts give a certain result.
+- These notes are meant to help. They are not legal advice.
+- Do you own rights to something here and see a problem? Please open an issue at https://github.com/nobatz/Nobatz-Prompt-Studio/issues and I will look into it.
 
 ---
 
@@ -66,11 +77,13 @@ MiniMax H3 is a product of MiniMax. This is an independent project with no conne
 
 **Schreibt Prompts für das Videomodell MiniMax H3, mit einem KI-Modell auf deinem eigenen PC.**
 
+Ich bin selbst Anfänger und möchte damit anderen Neueinsteigern helfen. Die App ist ein kostenloses Hobbyprojekt: keine Werbung, kein Verkauf, und ich sammle keine Daten. Sie hat keine Verbindung zu MiniMax.
+
 ### So geht es los
 
 1. Zip-Datei im Bereich **Releases** dieser Seite herunterladen.
 2. Entpacken (Rechtsklick, „Alle extrahieren“). Ein Ordner unter „Dokumente“ ist gut geeignet.
-3. `H3-Prompt-Studio.exe` doppelklicken.
+3. `Nobatz-Prompt-Studio.exe` doppelklicken.
 4. „PC prüfen“ klicken. Die App schlägt ein passendes Modell vor. Herunterladen und loslegen.
 
 LM Studio, Python oder ein Konto brauchst du nicht.
@@ -112,4 +125,14 @@ Getestet ist die App bisher auf einem PC mit NVIDIA-Karte (RTX 5080, Windows 11)
 
 Die App steht unter der [MIT-Lizenz](LICENSE.txt). Fremde Bestandteile und KI-Modelle haben eigene Lizenzen, siehe [LIZENZEN.txt](LIZENZEN.txt).
 
-MiniMax H3 ist ein Produkt von MiniMax. Dieses Projekt ist unabhängig und hat keine Verbindung zu MiniMax.
+### Wichtig zu wissen
+
+- Unabhängiges Hobbyprojekt: MiniMax hat diese App weder gemacht noch geprüft noch empfohlen. Der Name steht hier nur, um zu sagen, wofür die Prompts gedacht sind.
+- MiniMax H3 ist nicht enthalten: Die App schreibt nur Text. Sie lädt das Videomodell nicht und erzeugt keine Videos.
+- Regeln für H3 selbst: Die Lizenz der frei herunterladbaren H3-Gewichte (Stand August 2026) gilt nicht in der EU, in Großbritannien, Südkorea und den USA. Dort braucht man eine eigene Genehmigung von MiniMax. Die Online-Schnittstelle (API) bietet MiniMax nach eigenen Angaben weltweit an. Bitte prüfe die aktuellen Bedingungen: https://huggingface.co/MiniMaxAI/MiniMax-H3
+- Deine Inhalte: Nutze nur Bilder, Videos und Töne, die du verwenden darfst. Zeigst du echte Personen, brauchst du in der Regel ihre Zustimmung. Für das, was du mit den Prompts machst, bist du verantwortlich.
+- Prompts können Fehler enthalten. Lies sie, bevor du sie benutzt.
+- Keine Versprechen: Ich biete die App so an, wie sie ist, in meiner Freizeit. Ich kann nicht garantieren, dass sie auf jedem PC läuft, dass ich bei jedem Problem helfen kann oder dass die Prompts ein bestimmtes Ergebnis liefern.
+- Diese Hinweise sollen helfen. Sie sind keine Rechtsberatung.
+- Du hast Rechte an etwas hier und siehst ein Problem? Schreib bitte unter https://github.com/nobatz/Nobatz-Prompt-Studio/issues, dann kümmere ich mich darum.
+

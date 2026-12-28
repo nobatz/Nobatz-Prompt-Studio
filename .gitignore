@@ -1,0 +1,13 @@
+# Entsteht erst beim Benutzen und gehört nicht ins Repository
+Nobatz-Prompt-Studio.exe
+programme/
+modelle/
+arbeit/
+verlauf/
+fenster/
+einstellungen.json
+modelle.json
+modelle-neu.json
+katalog-neu.json
+protokoll.txt
+*.TMP

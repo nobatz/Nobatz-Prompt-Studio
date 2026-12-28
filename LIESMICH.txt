@@ -1,0 +1,91 @@
+﻿Nobatz Prompt Studio
+====================
+
+Schreibt Prompts für das Videomodell MiniMax H3, mit einem KI-Modell auf deinem eigenen PC.
+Ich bin selbst Anfänger und möchte damit anderen Neueinsteigern helfen. Die App ist ein kostenloses Hobbyprojekt: keine Werbung, kein Verkauf, und ich sammle keine Daten.
+
+So startest du
+1. Zip-Datei entpacken: Rechtsklick, „Alle extrahieren“. Ein Ordner unter „Dokumente“ ist gut geeignet.
+2. Nobatz-Prompt-Studio.exe doppelklicken.
+3. „PC prüfen“ klicken, ein Modell auswählen (die Empfehlung ist schon angekreuzt) und herunterladen. Fertig.
+
+Windows zeigt vielleicht „Der Computer wurde durch Windows geschützt“.
+Das passiert bei neuen Programmen ohne gekaufte Signatur. Lade die App nur von der offiziellen Seite.
+Vertraust du ihr, klicke „Weitere Informationen“ und „Trotzdem ausführen“.
+Der vollständige Quelltext liegt im Ordner „quelle“. Mit bauen.cmd erzeugst du die exe selbst.
+
+Was du brauchst
+- Windows 10 oder 11 (64 Bit) und Microsoft Edge (ist in Windows enthalten)
+- 3 bis 12 GB freien Platz, je nach Modell
+- am besten eine Grafikkarte mit 8 GB oder mehr, es geht aber auch ohne
+
+Was auf deinem PC passiert
+- Alles liegt in diesem Ordner. In Windows wird nichts installiert und nichts eingetragen.
+- Ins Internet geht die App für Downloads, Modell-Links und einmal am Tag für die Suche nach neuen Modellen.
+  Dabei fragt sie nur die öffentliche Liste bei huggingface.co ab. Die tägliche Suche lässt sich abschalten.
+- Bilder, Videos und Texte bleiben auf deinem PC.
+- Das Fenster zeigt Microsoft Edge an. Edge selbst kann Kontakt zu Microsoft aufnehmen, darauf hat die App
+  nur begrenzt Einfluss. Deine Inhalte gibt sie nicht weiter.
+- Jeden Schritt schreibt sie in protokoll.txt.
+- Löschen: Fenster schließen und den Ordner löschen.
+
+Lizenz
+- MIT: Du darfst die App kostenlos nutzen, ändern und weitergeben, auch gewerblich. Der Lizenztext
+  muss dabei bleiben, eine Haftung ist ausgeschlossen, soweit das Gesetz es zulässt. Der verbindliche Text steht in LICENSE.txt.
+- Fremde Bestandteile und KI-Modelle haben eigene Lizenzen, siehe LIZENZEN.txt.
+
+Wichtig zu wissen
+- Unabhängiges Hobbyprojekt: MiniMax hat diese App weder gemacht noch geprüft noch empfohlen. Der Name steht hier nur, um zu sagen, wofür die Prompts gedacht sind.
+- MiniMax H3 ist nicht enthalten: Die App schreibt nur Text. Sie lädt das Videomodell nicht und erzeugt keine Videos.
+- Regeln für H3 selbst: Die Lizenz der frei herunterladbaren H3-Gewichte (Stand August 2026) gilt nicht in der EU, in Großbritannien, Südkorea und den USA. Dort braucht man eine eigene Genehmigung von MiniMax. Die Online-Schnittstelle (API) bietet MiniMax nach eigenen Angaben weltweit an. Bitte prüfe die aktuellen Bedingungen: https://huggingface.co/MiniMaxAI/MiniMax-H3
+- Deine Inhalte: Nutze nur Bilder, Videos und Töne, die du verwenden darfst. Zeigst du echte Personen, brauchst du in der Regel ihre Zustimmung. Für das, was du mit den Prompts machst, bist du verantwortlich.
+- Prompts können Fehler enthalten. Lies sie, bevor du sie benutzt.
+- Keine Versprechen: Ich biete die App so an, wie sie ist, in meiner Freizeit. Ich kann nicht garantieren, dass sie auf jedem PC läuft, dass ich bei jedem Problem helfen kann oder dass die Prompts ein bestimmtes Ergebnis liefern.
+- Diese Hinweise sollen helfen. Sie sind keine Rechtsberatung.
+- Du hast Rechte an etwas hier und siehst ein Problem? Schreib bitte unter https://github.com/nobatz/Nobatz-Prompt-Studio/issues, dann kümmere ich mich darum.
+
+
+ENGLISH
+
+Writes prompts for the MiniMax H3 video model, using an AI model on your own PC.
+I'm a beginner myself and made this to help other beginners. It is a free hobby project: no ads, nothing to buy, no data collected by me.
+
+How to start
+1. Unpack the zip file: right-click, “Extract All”. A folder in “Documents” works well.
+2. Double-click Nobatz-Prompt-Studio.exe. You can switch to English at the top.
+3. Click “Check my PC”, choose a model (the recommendation is already selected) and download it. Done.
+
+Windows may show “Windows protected your PC”.
+This happens with new programs that have no paid signature. Only get the app from its official page.
+If you trust it, click “More info” and “Run anyway”.
+The complete source is in the folder “quelle”. bauen.cmd builds the exe from it.
+
+What you need
+- Windows 10 or 11 (64 bit) and Microsoft Edge (part of Windows)
+- 3 to 12 GB of free space, depending on the model
+- ideally a graphics card with 8 GB or more, but it also works without one
+
+What happens on your PC
+- Everything is in this folder. Nothing is installed or registered in Windows.
+- The app goes online for downloads, model links and once a day to look for new models.
+  It only requests the public list from huggingface.co. The daily search can be switched off.
+- Images, videos and texts stay on your PC.
+- The window is shown by Microsoft Edge. Edge itself may contact Microsoft, which the app can only limit.
+  The app does not pass on your content.
+- Every step is written to protokoll.txt.
+- To remove it: close the window and delete the folder.
+
+Licence
+- MIT: You may use, change and share the app free of charge, also commercially. The licence text must
+  stay with it, and there is no liability as far as the law allows. The binding text is in LICENSE.txt.
+- Third-party components and AI models have their own licences, see LIZENZEN.txt.
+
+Good to know
+- Independent hobby project: MiniMax did not make, review or endorse this app. The name is only used to say what the prompts are for.
+- MiniMax H3 is not included: The app only writes text. It does not download the video model and does not create videos.
+- Rules for H3 itself: The licence of the downloadable H3 weights (as of August 2026) does not cover the EU, the UK, South Korea and the USA. There you need separate permission from MiniMax. MiniMax says its online API is available worldwide. Please check the current terms: https://huggingface.co/MiniMaxAI/MiniMax-H3
+- Your content: Only use images, videos and sounds you are allowed to use. If you show real people, you usually need their consent. You are responsible for what you do with the prompts.
+- Prompts can contain mistakes. Read them before you use them.
+- No promises: I offer the app as it is, in my free time. I can't guarantee that it works on every PC, that I can help with every problem or that the prompts give a certain result.
+- These notes are meant to help. They are not legal advice.
+- Do you own rights to something here and see a problem? Please open an issue at https://github.com/nobatz/Nobatz-Prompt-Studio/issues and I will look into it.

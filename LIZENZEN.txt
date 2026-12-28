@@ -1,0 +1,29 @@
+﻿Fremde Bestandteile / Third-party components
+============================================
+
+In diesem Paket enthalten / Included in this package
+- YAMNet (ONNX), Google / audiomagic, Apache-2.0, https://huggingface.co/audiomagic/yamnet-onnx
+  Original: Google, https://github.com/tensorflow/models/tree/master/research/audioset/yamnet
+  Änderung / change: von audiomagic aus TensorFlow nach ONNX umgewandelt / converted from TensorFlow to ONNX by audiomagic
+  Lizenztext / licence text: app\klang\LICENSE-YAMNet.txt
+
+Werden erst nach deinem Klick von der Quelle geladen / Loaded from the source only after your click
+- llama.cpp, MIT, https://github.com/ggml-org/llama.cpp
+- FFmpeg (Build von gyan.dev), GPL-3.0, https://www.gyan.dev/ffmpeg/builds/
+- Whisper large-v3-turbo (whisper.cpp), MIT, https://huggingface.co/ggerganov/whisper.cpp
+- Qwen3.5 2B, 4B, 9B, 27B (GGUF von unsloth), Apache-2.0, https://huggingface.co/unsloth
+- Neu erschienene oder eigene Modelle: Lizenz steht beim Modell in der App
+  Newly released or own models: the licence is shown next to the model in the app
+
+MiniMax H3
+- Unabhängiges Hobbyprojekt: MiniMax hat diese App weder gemacht noch geprüft noch empfohlen. Der Name steht hier nur, um zu sagen, wofür die Prompts gedacht sind.
+- MiniMax H3 ist nicht enthalten: Die App schreibt nur Text. Sie lädt das Videomodell nicht und erzeugt keine Videos.
+- Regeln für H3 selbst: Die Lizenz der frei herunterladbaren H3-Gewichte (Stand August 2026) gilt nicht in der EU, in Großbritannien, Südkorea und den USA. Dort braucht man eine eigene Genehmigung von MiniMax. Die Online-Schnittstelle (API) bietet MiniMax nach eigenen Angaben weltweit an. Bitte prüfe die aktuellen Bedingungen: https://huggingface.co/MiniMaxAI/MiniMax-H3
+- Deine Inhalte: Nutze nur Bilder, Videos und Töne, die du verwenden darfst. Zeigst du echte Personen, brauchst du in der Regel ihre Zustimmung. Für das, was du mit den Prompts machst, bist du verantwortlich.
+- Prompts können Fehler enthalten. Lies sie, bevor du sie benutzt.
+
+- Independent hobby project: MiniMax did not make, review or endorse this app. The name is only used to say what the prompts are for.
+- MiniMax H3 is not included: The app only writes text. It does not download the video model and does not create videos.
+- Rules for H3 itself: The licence of the downloadable H3 weights (as of August 2026) does not cover the EU, the UK, South Korea and the USA. There you need separate permission from MiniMax. MiniMax says its online API is available worldwide. Please check the current terms: https://huggingface.co/MiniMaxAI/MiniMax-H3
+- Your content: Only use images, videos and sounds you are allowed to use. If you show real people, you usually need their consent. You are responsible for what you do with the prompts.
+- Prompts can contain mistakes. Read them before you use them.
