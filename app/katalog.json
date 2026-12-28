@@ -1,0 +1,33 @@
+{
+ "stand": 1, "aktuell": "",
+ "programme": [
+  {"id":"rechner","name":"llama.cpp b13759 (Vulkan)","datei":"llama-b13759-bin-win-vulkan-x64.zip","url":"https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-vulkan-x64.zip","bytes":31213082,"sha256":"fd87831806e9cfb0287c46d0d923fd31fc040abbc57b0e3c72177a800963d8b8","ziel":"programme/llama","pruef":"llama-server.exe","lizenz":"MIT","seite":"https://github.com/ggml-org/llama.cpp",
+   "wozu":{"de":"Das Rechenprogramm. Es führt das Bildmodell auf deiner Grafikkarte oder deinem Prozessor aus.","en":"The engine. It runs the vision model on your graphics card or processor."}},
+  {"id":"ffmpeg","name":"FFmpeg 9.0.2","datei":"ffmpeg-9.0.2-full_build.zip","url":"https://github.com/GyanD/codexffmpeg/releases/download/9.0.2/ffmpeg-9.0.2-full_build.zip","bytes":257736868,"sha256":"759d0a9831c436a0eb331ad36f236c06cb04aaa0005da46571f0e9d3d9206f6b","ziel":"programme/ffmpeg","pruef":"ffmpeg.exe","nur":["ffmpeg.exe","ffprobe.exe","LICENSE","README.txt"],"lizenz":"GPL-3.0","seite":"https://www.gyan.dev/ffmpeg/builds/",
+   "wozu":{"de":"Zerlegt Videos in Einzelbilder und liest den Ton aus.","en":"Splits videos into frames and reads the sound."}},
+  {"id":"sprache","name":"Whisper large-v3-turbo","datei":"ggml-large-v3-turbo-q5_0.bin","url":"https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo-q5_0.bin","bytes":574041195,"sha256":"394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2","ziel":"modelle","pruef":"ggml-large-v3-turbo-q5_0.bin","lizenz":"MIT","seite":"https://huggingface.co/ggerganov/whisper.cpp",
+   "wozu":{"de":"Erkennt, was in einem Video gesprochen wird.","en":"Recognises what is said in a video."}}
+ ],
+ "modelle": [
+  {"id":"qwen3.5-2b-q4","name":"Qwen3.5 2B Q4","stufe":{"de":"Klein","en":"Small"},"lizenz":"Apache-2.0","seite":"https://huggingface.co/unsloth/Qwen3.5-2B-GGUF","empfehlen":true,
+   "text":{"de":"Genügsam, für schwächere PCs. Übersieht mehr Einzelheiten.","en":"Modest, for weaker PCs. Misses more details."},
+   "dateien":[{"art":"modell","datei":"Qwen3.5-2B-Q4_K_M.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf","bytes":1280835840,"sha256":"aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"},
+    {"art":"bild","datei":"mmproj-BF16.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/mmproj-BF16.gguf","bytes":671372992,"sha256":"f17196c0d8fc756bc65be60075bd4a359917eee8a438505639511727c585d3c2"}]},
+  {"id":"qwen3.5-4b-q4","name":"Qwen3.5 4B Q4","stufe":{"de":"Mittel","en":"Medium"},"lizenz":"Apache-2.0","seite":"https://huggingface.co/unsloth/Qwen3.5-4B-GGUF","empfehlen":true,
+   "text":{"de":"Guter Mittelweg für Grafikkarten mit 8 GB.","en":"A good middle way for graphics cards with 8 GB."},
+   "dateien":[{"art":"modell","datei":"Qwen3.5-4B-Q4_K_M.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf","bytes":2740937888,"sha256":"00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"},
+    {"art":"bild","datei":"mmproj-BF16.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/mmproj-BF16.gguf","bytes":675569344,"sha256":"302b92d565080b9cc0281186979ae75a7429ec23d14f6f7607a035539b21f3a6"}]},
+  {"id":"qwen3.5-9b-q4","name":"Qwen3.5 9B Q4","stufe":{"de":"Groß","en":"Large"},"lizenz":"Apache-2.0","seite":"https://huggingface.co/unsloth/Qwen3.5-9B-GGUF","empfehlen":true,
+   "text":{"de":"Genau und trotzdem schnell, für Grafikkarten ab 12 GB.","en":"Accurate and still fast, for graphics cards with 12 GB or more."},
+   "dateien":[{"art":"modell","datei":"Qwen3.5-9B-Q4_K_M.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf","bytes":5680522464,"sha256":"03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"},
+    {"art":"bild","datei":"mmproj-BF16.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-BF16.gguf","bytes":921705024,"sha256":"853698ce7aa6c7ba732478bad280240969ddf7b0fcbf93900046f63903a83383"}]},
+  {"id":"qwen3.5-9b-q8","name":"Qwen3.5 9B Q8","stufe":{"de":"Groß und genauer","en":"Large and more accurate"},"lizenz":"Apache-2.0","seite":"https://huggingface.co/unsloth/Qwen3.5-9B-GGUF","empfehlen":true,
+   "text":{"de":"Dasselbe Modell, weniger stark verkleinert. Auf diese Größe ist die App abgestimmt.","en":"The same model, compressed less. The app is tuned to this size."},
+   "dateien":[{"art":"modell","datei":"Qwen3.5-9B-Q8_0.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q8_0.gguf","bytes":9527502048,"sha256":"809626574d0cb43d4becfa56169980da2bb448f2299270f7be443cb89d0a6ae4"},
+    {"art":"bild","datei":"mmproj-BF16.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-BF16.gguf","bytes":921705024,"sha256":"853698ce7aa6c7ba732478bad280240969ddf7b0fcbf93900046f63903a83383"}]},
+  {"id":"qwen3.5-27b-q4","name":"Qwen3.5 27B Q4","stufe":{"de":"Sehr groß","en":"Very large"},"lizenz":"Apache-2.0","seite":"https://huggingface.co/unsloth/Qwen3.5-27B-GGUF","empfehlen":false,
+   "text":{"de":"Für Grafikkarten mit 24 GB. Mit dieser App noch nicht getestet.","en":"For graphics cards with 24 GB. Not tested with this app yet."},
+   "dateien":[{"art":"modell","datei":"Qwen3.5-27B-Q4_K_M.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-27B-GGUF/resolve/3221f178a6b842d04f1fb42f1c413534adcc0a6a/Qwen3.5-27B-Q4_K_M.gguf","bytes":16740812704,"sha256":"84b5f7f112156d63836a01a69dc3f11a6ba63b10a23b8ca7a7efaf52d5a2d806"},
+    {"art":"bild","datei":"mmproj-BF16.gguf","url":"https://huggingface.co/unsloth/Qwen3.5-27B-GGUF/resolve/3221f178a6b842d04f1fb42f1c413534adcc0a6a/mmproj-BF16.gguf","bytes":931145984,"sha256":"29fe388bf3a45b981b2b38b966834f90cbabf998158d75ff1dd1b70a9f5f121c"}]}
+ ]
+}
