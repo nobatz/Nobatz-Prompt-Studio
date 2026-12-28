@@ -1,0 +1,58 @@
+# Baut das Paket öffentlich nachvollziehbar aus dem Quelltext und stellt es als Release bereit.
+# Startet nur von Hand (Actions > Paket bauen > Run workflow).
+name: Paket bauen
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  paket:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Zeilenenden unverändert lassen
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v7
+      - name: Geräuscherkennung ergänzen, falls sie fehlt
+        run: |
+          $f = 'app\klang\yamnet.onnx'
+          $neu = -not (Test-Path $f)
+          if ($neu) { Invoke-WebRequest 'https://huggingface.co/audiomagic/yamnet-onnx/resolve/f25b741c2f0bdc6d7e6db24b5fddda23347dbafd/yamnet.onnx' -OutFile $f }
+          if ((Get-FileHash $f).Hash -ne 'D3835FFBBD4A1BB3E777F0CA217B5007907F5171DD5D17C4236B95B2AF8F908E') { throw 'Prüfsumme von yamnet.onnx stimmt nicht' }
+          if ($neu) {
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add $f
+            git commit -m 'YAMNet ergänzt'
+            if ($LASTEXITCODE) { throw 'Commit fehlgeschlagen' }
+            git push
+            if ($LASTEXITCODE) { throw 'Push fehlgeschlagen' }
+          }
+      - name: Paket bauen
+        run: |
+          cmd /c quelle\paket.cmd
+          if ($LASTEXITCODE) { throw 'Bau fehlgeschlagen' }
+          Move-Item ..\Nobatz-Prompt-Studio-1.0.zip $env:RUNNER_TEMP
+      - name: Paket entpacken und App starten
+        run: |
+          cd $env:RUNNER_TEMP
+          tar -xf Nobatz-Prompt-Studio-1.0.zip
+          $p = Start-Process .\Nobatz-Prompt-Studio\Nobatz-Prompt-Studio.exe 'ohne-browser' -PassThru
+          Start-Sleep 5
+          foreach ($s in 'start', 'api/einrichtung') {
+            $r = Invoke-WebRequest "http://localhost:8781/$s" -UseBasicParsing
+            "$s $($r.StatusCode)"
+          }
+          Stop-Process $p
+      - name: Veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $z = "$env:RUNNER_TEMP\Nobatz-Prompt-Studio-1.0.zip"
+          $h = (Get-FileHash $z).Hash.ToLower()
+          (Get-Content .github\release-text.md -Raw).Replace('{SHA256}', $h) | Set-Content "$env:RUNNER_TEMP\text.md"
+          gh release create v1.0 $z --target main --title 'Nobatz Prompt Studio 1.0' --notes-file "$env:RUNNER_TEMP\text.md"
+          if ($LASTEXITCODE) { throw 'Release fehlgeschlagen' }
